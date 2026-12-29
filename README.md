@@ -49,7 +49,7 @@ flutter run
 
 ## Credits
 
-The original repository, with its full commit history, is [SyedAsharRaza/foodparadise](https://github.com/SyedAsharRaza/foodparadise) by Syed Ashar Raza. This copy is kept by [Muhammad Muneeb Mustafa](https://github.com/tf-muneeb).
+The original repository, with its full commit history, is [SyedAsharRaza/foodparadise](https://github.com/SyedAsharRaza/foodparadise) by Syed Ashar Raza. [Muhammad Muneeb Mustafa](https://github.com/tf-muneeb), who keeps this copy, worked on the Flutter frontend.
 
 ## License
 
